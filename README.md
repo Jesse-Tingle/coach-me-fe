@@ -1,201 +1,428 @@
-# 1️⃣ Coach Me
+# Coach Me | Frontend
 
-1️⃣ You can find the deployed project at (https://lambda-coachme.com)
+A collaborative full-stack coaching platform designed to help
+coaches manage client relationships, organize coaching sessions,
+and monitor individual goals and progress.
 
-## Code Climate
+This repository contains the React frontend developed as part
+of Lambda School Labs (now BloomTech).
 
-![](https://api.codeclimate.com/v1/badges/bc888c901260b12fae40/maintainability)
-![](https://api.codeclimate.com/v1/badges/bc888c901260b12fae40/test_coverage)
+[Backend Repository](https://github.com/Jesse-Tingle/coach-me-be) ·
+[Original Frontend Repository](https://github.com/BloomTech-Labs/coach-me-fe) ·
+[Contributors](https://github.com/BloomTech-Labs/coach-me-fe/graphs/contributors)
 
-## 4️⃣ Contributors
+---
 
-# Current Web Developers
+## Overview
 
-[Brain Taveras](https://github.com/brianetaveras) | [Joshua Burleson](https://github.com/Joshua-Burleson) | [Joshua Humprey](https://github.com/Humphreyj) | [Trey McGarity](https://github.com/TreyMcGarity) | [Jesse Tingle](https://github.com/Jesse-Tingle)
+Coach Me provides a centralized interface for coaches and
+clients to manage their coaching relationships, communicate,
+and track progress toward individual goals.
 
-[<img src"https://avatars2.githubusercontent.com/u/52111440?s=400&u=b8280c3bf99e5946dbbf8712364cf36905757692&v=4" width="200" />](https://github.com/brianetaveras) | [<img src="https://avatars1.githubusercontent.com/u/52901917?s=400&u=e2fa73dfcc0594ade5fcc8fc0ef7112d40c34e9e&v=4" width="200" />](https://github.com/Joshua-Burleson) | [<img src="https://avatars3.githubusercontent.com/u/25293087?s=400&u=b5f66eff93935f3aaf92d4dd4c8cf1121d633654&v=4" width="200" />](https://github.com/Humphreyj) | [<img src="https://avatars1.githubusercontent.com/u/42306353?s=460&u=65371f6479b1595f917516932f5bb3658fc38ded&v=4.png" width = "200" />](https://github.com/TreyMcGarity) | [<img src="https://avatars.githubusercontent.com/Jesse-Tingle" width= "200" /> ](https://github.com/Jesse-Tingle)
+The frontend was developed using React, Redux, React Router,
+and Axios, with a separate RESTful API built using Node.js,
+Express, and PostgreSQL.
 
-# Previous Web Developers
+The project provided experience developing software in a
+collaborative environment, working across application layers,
+and translating UX feedback into interface improvements.
 
-| [Isaiah Francois](https://github.com/FrancoisCoding)| [Nick Ballenger](https://github.com/Nick-Ballenger) | [Pat Palmerston](https://github.com/patpalmerston) | [Josh Gorton](https://github.com/jjgorton) | [Darren Richardson](https://github.com/AntonioUniverse) | [Mason Karsevar](https://github.com/Karsevar) | [Jenny Li](https://github.com/jli226) |
+## My Contributions
+
+As a full-stack developer on the Coach Me team, I contributed
+to frontend development, API integration, database modeling,
+and backend functionality.
+
+### Frontend Development
+
+- Developed client search form components.
+- Implemented client list rendering within the search interface.
+- Contributed to client search functionality and API integration.
+- Refined dashboard layouts, spacing, and component styling.
+- Updated landing page styling based on UX feedback.
+- Collaborated with other developers through feature branches
+  and Git-based workflows.
+
+### Backend Development
+
+- Implemented REST API endpoints for client goal management.
+- Developed query-based client search functionality.
+- Created database tables and seed data for client conditions.
+- Addressed issues with coach endpoints and development data.
+
+### Selected Frontend Contributions
+
+| Contribution | Source |
+|---|---|
+| Landing page updates following UX feedback | [View commit](https://github.com/Jesse-Tingle/coach-me-fe/commit/c5e1715fa181a8d8d801fff44c6347c8a5a1e95f) |
+| Client search development | [View commit](https://github.com/Jesse-Tingle/coach-me-fe/commit/ec1d639663ea4c61ba8c5071f783ae8cdbbb6160) |
+| Search form implementation | [View commit](https://github.com/Jesse-Tingle/coach-me-fe/commit/497619cc21775d838b048b98f7f74651ac8a1f5e) |
+| Dashboard styling improvements | [View commit](https://github.com/Jesse-Tingle/coach-me-fe/commit/6b0b4ec3020aed1c1aaf88617f483764444ce10e) |
+| Client list rendering | [View commit](https://github.com/Jesse-Tingle/coach-me-fe/commit/2fd48662a84f0f8d6203797c770154d924430510) |
+
+[View my frontend commit history](https://github.com/Jesse-Tingle/coach-me-fe/commits/master/?author=Jesse-Tingle)
+
+---
+
+## Features
+
+### Coach Dashboard
+
+- Client management interface
+- Client search functionality
+- Dashboard navigation
+- Coaching notifications
+- Resource center
+- Messaging interface
+
+### Client Experience
+
+- Account registration
+- Multi-step profile creation
+- Client authentication
+- Health metrics interface
+- Coaching communication
+
+### User Interface
+
+- Reusable React components
+- Client-side routing
+- Form handling and validation
+- Shared application state
+- Side drawer navigation
+- API integration
+
+---
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Language | JavaScript |
+| Frontend | React 16 |
+| State Management | Redux, Redux Thunk, React Context |
+| Routing | React Router |
+| API Integration | Axios |
+| Styling | CSS, Sass |
+| UI Libraries | Material UI, Ant Design |
+| Forms and Validation | Formik, Yup |
+| Data Visualization | Chart.js, React Chart.js |
+| Communication | Twilio Chat, Socket.IO Client |
+| Testing Tools | Jest, Cypress |
+| Development Tools | Git, GitHub, npm, Create React App |
+
+---
+
+## Application Architecture
+
+The frontend organizes application functionality into React
+components, shared state management, routing, and API utilities.
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Application]
+    B --> C[React Router]
+    C --> D[Coach Dashboard]
+    C --> E[Client Interface]
+    C --> F[Authentication]
+    D --> G[Redux Store]
+    E --> G
+    D --> H[Axios API Client]
+    E --> H
+    F --> H
+    H --> I[Express REST API]
+    I --> J[(PostgreSQL)]
+```
+
+This diagram illustrates the application's primary components and
+their relationships at a high level.
+
+## Project Structure
+
+```text
+coach-me-fe/
+├── .github/
+├── public/
+├── src/
+│   ├── Routes/
+│   │   └── Routes.js
+│   ├── components/
+│   │   ├── _global/
+│   │   ├── dashboard/
+│   │   ├── footer/
+│   │   ├── login/
+│   │   ├── navigation/
+│   │   ├── register/
+│   │   ├── sidedrawer/
+│   │   ├── splash_page/
+│   │   └── video_call/
+│   ├── redux/
+│   ├── sass/
+│   ├── utils/
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── store.js
+├── .env.example
+├── .node-version
+├── cypress.json
+├── package.json
+└── README.md
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- A configured Coach Me backend API
+
+This application was originally developed in 2020 and uses
+legacy dependencies. Compatibility with current runtime and
+dependency versions has not been verified.
+
+Refer to the repository's `.node-version` file for the
+originally specified Node.js version.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Jesse-Tingle/coach-me-fe.git
+cd coach-me-fe
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure environment variables
+
+Create a local environment file using the provided example.
+
+```bash
+cp .env.example .env
+```
+
+The example configuration includes the following variables.
+
+| Variable | Description |
+|---|---|
+| REACT_APP_BACKEND | Backend API base URL |
+| VIDEO_SOCKET_SERVER | Video socket server configuration |
+
+Additional configuration may be required for third-party
+services and communication features.
+
+Do not include private credentials or server-side secrets in
+frontend environment variables.
 
-| [<img src="https://avatars1.githubusercontent.com/u/42652624?s=400&u=3dec76e609673645ad239bbadbdb5a082acd008a&v=4.png" width = "90" />](https://github.com/FrancoisCoding) | [<img src="https://avatars3.githubusercontent.com/u/46663387?s=460&v=4" width = "90" />](https://github.com/Nick-Ballenger) | [<img src="https://avatars2.githubusercontent.com/u/45890605?s=460&v=4" width = "90" />](https://github.com/patpalmerston) | [<img src="https://avatars0.githubusercontent.com/u/46949726?s=460&v=4" width = "90" />](https://github.com/jjgorton) | [<img src="https://avatars0.githubusercontent.com/u/43352876?s=460&v=4" width = "90" />](https://github.com/AntonioUniverse) |
-| [<img src="https://avatars3.githubusercontent.com/u/30188331?s=460&v=4" width = "90" />](https://github.com/Karsevar)
-| [<img src="https://avatars0.githubusercontent.com/u/43501127?s=460&v=4" width = "90" />](https://github.com/jli226) |
+### 4. Configure the backend
+
+The frontend communicates with a separate Express REST API.
 
-<br>
+Follow the installation and database configuration instructions
+in the [Coach Me backend repository](https://github.com/Jesse-Tingle/coach-me-be).
 
-<br>
-# UX
+### 5. Start the development server
 
-![MIT](https://img.shields.io/packagist/l/doctrine/orm.svg)
+```bash
+npm start
+```
 
-![React](https://img.shields.io/badge/react-v16.7.0--alpha.2-blue.svg)
+The default Create React App development address is:
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/b5c4db1c-b10d-42c3-b157-3746edd9e81d/deploy-status)](<[https://app.coachmehealth.org/](https://app.coachmehealth.org/)>)
+```text
+http://localhost:3000
+```
 
-[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
+---
 
-## Project Overview
+## Available Scripts
 
-1️⃣ [Trello Board](https://trello.com/b/vFsWxL6U/labs-17-coach-me)
+| Command | Description |
+|---|---|
+| `npm start` | Start the development server |
+| `npm run build` | Generate a production build |
+| `npm test` | Run the configured React test command with coverage |
+| `npm run cypress` | Open the Cypress test runner |
+| `npm run coverage` | Run the project's coverage script |
 
-1️⃣ [Product Canvas](https://www.notion.so/1177396e9f8943aba9c31db3cf651859?v=bd3082e9eca64056bde2aa48fca4801c)
+---
 
-1️⃣ [UX Design files](https://www.figma.com/file/LfI0j1twxjcgzQIAN2fIYI/Labs17_Coach-Me%2C-Justin-M-%26-Rachel?node-id=639%3A52)
+## Application Routing
 
-Coach Me is an application created with real communication between health coaches and low income patients at it's heart. It allows for health coaches and patients to easily interact and communicate with each other.
+React Router manages navigation between application views.
+Custom route components are used for selected protected pages.
 
-### 4️⃣ Key Features
+### Selected Routes
 
--   Log user health data
+| Route | Purpose |
+|---|---|
+| `/coach-register` | Coach registration |
+| `/coach-login` | Coach authentication |
+| `/client-login` | Client authentication |
+| `/dashboard` | Coach dashboard |
+| `/search-clients` | Client search |
+| `/coach-notifications` | Coach notifications |
+| `/coach-resource-center` | Coaching resources |
+| `/coach-messages` | Coach messaging |
+| `/createAccount` | Client account creation |
+| `/metrics` | Health metrics |
+| `/chat` | Video communication |
+| `/password-reset` | Password reset interface |
 
--   Data Visualization of health metrics
--   Coach Dashboard (easily searchable and interactive list of clients and client data)
--   SMS messaging (twilio integration)
--   SMS Reminder/Scheduler (integrating Cron Jobs)
+### Routing Resources
 
-## 1️⃣ Tech Stack
+- [Application Routes](./src/Routes/Routes.js)
+- [Private Route Component](./src/utils/PrivateRoute.js)
+- [Private Coach Route Component](./src/utils/PrivateCoachRoute.js)
 
-### Front end built using:
+---
 
-<<<<<<< HEAD
+## State Management
 
--   React
+The application combines Redux and React Context to manage
+shared application state and interface behavior.
 
--   Redux
+### Redux
 
--   Sass
+- Centralized application store
+- Reducer-based state updates
+- Asynchronous actions through Redux Thunk
 
--   Axios
+### React Context
 
--   Redux-Thunk
--   Redux-Logger
--   Twilio
--   Chart JS
--   Cypress
--   Font Awesome
--   Moment JS
--   # Yup
--   React
--   Redux
--   Sass
--   Axios
--   Redux-Thunk
--   Redux-Logger
--   Twilio
--   Chart JS
--   Cypress
--   Font Awesome
--   Moment JS
--   Yup
-    > > > > > > > ae37f97e5aac42d39f874c4e96437c5643b51313
+- Shared interface state
+- Navigation drawer visibility
+- Component-level access to shared UI behavior
 
-#### React
+### State Management Resources
 
--   Familiarity with react (lower technical debt)
+- [Redux Store](./src/store.js)
+- [Redux Directory](./src/redux)
+- [Application Entry Component](./src/App.js)
+- [Context Utilities](./src/utils/context)
 
--   Single page application needed
+---
 
--   Faster Load Times (more performant)
+## API Integration
 
--   Reusable UI Components
+The frontend communicates with the Coach Me REST API through
+Axios-based HTTP clients.
 
-#### Front end deployed to (app.coachmehealth.org)
+The application includes utilities for configuring API base URLs
+and sending credentialed requests.
 
-#### [Back end](<[https://coach-me-backend.herokuapp.com/](https://coach-me-backend.herokuapp.com/)>) built using:
+### API Resources
 
--   Node JS
--   Express
--   Twilio
--   Cron Jobs
--   Airtable
+- [API Client](./src/utils/api.js)
+- [Credentialed Axios Client](./src/utils/axiosWithCred.js)
+- [Backend Documentation](https://github.com/Jesse-Tingle/coach-me-be)
 
-# APIs
+---
 
-## 3️⃣ Twilio
+## Testing
 
-Twilio allows for in app sms messaging to be used
+The repository includes testing dependencies and configuration
+for React Scripts and Cypress.
 
-## 3️⃣ Airtable
+### React Test Runner
 
-Allows for extra data storage and retrieval
+```bash
+npm test
+```
 
-# 3️⃣ Environment Variables
+### Cypress
 
-In order for the app to function correctly, the user must set up their own environment variables. There should be a .env file containing the following:
+```bash
+npm run cypress
+```
 
-Production Server
-REACT_APP_BACK_END_URL=https://coach-me-backend.herokuapp.com
+### Production Build
 
-Development/ Staging Server
-REACT_APP_BACK_END_URL=https://coach-me-development.herokuapp.com
-REACT_APP_SET_INTERVAL = 5000000
+```bash
+npm run build
+```
 
-Local Server
-REACT_APP_BACK_END_URL=http://localhost:3000
+Current test coverage, build compatibility, and test results
+have not been independently verified.
 
-# 4️⃣ Testing
+---
 
-# Cypress
+## Engineering Experience
 
-Cypress was used for it's in depth testing features. From actual clickthroughs, to real videos of the app crashing (and what causes it to crash) Cypress had us covered.
+This project provided practical experience with:
 
-# 4️⃣ Installation Instructions
+- Collaborative frontend development
+- Component-based application architecture
+- Client-side routing and navigation
+- Shared application state management
+- REST API consumption
+- Search interface development
+- Form handling and validation
+- Translating UX feedback into interface improvements
+- Coordinating frontend and backend functionality
+- Git-based collaboration and feature branching
 
-In the root folder run "yarn"
+---
 
-## Other Scripts
+## Project Status
 
--   yarn start (starts local server)
+Coach Me is a historical collaborative educational project
+originally developed through Lambda School Labs.
 
-*   yarn cypress - runs all cypress tests
-*   yarn test - runs all react testing tests
+This fork is maintained as a portfolio reference documenting
+my individual contributions and collaborative development
+experience.
 
-# Contributing
+The application uses legacy dependencies and integrations.
+Dependency modernization, configuration updates, testing, and
+security review would be required before production use.
 
-When contributing to this repository, please first discuss the change you wish to make via issue, email, or any other method with the owners of this repository before making a change.
+Current deployment availability and complete application
+functionality have not been verified.
 
-Please note we have a [code of conduct](./CODE_OF_CONDUCT.md). Please follow it in all your interactions with the project.
+---
 
-## Issue/Bug Request
+## Team and Attribution
 
-**If you are having an issue with the existing project code, please submit a bug report under the following guidelines:**
+Coach Me was developed collaboratively by students participating
+in Lambda School Labs, now known as BloomTech.
 
--   Check first to see if your issue has already been reported.
+This repository is a personal fork of the original team's
+frontend repository.
 
--   Check to see if the issue has recently been fixed by attempting to reproduce the issue using the latest master branch in the repository.
+### Development Team
 
--   Create a live example of the problem.
+- [Brian Taveras](https://github.com/brianetaveras)
+- [Joshua Burleson](https://github.com/Joshua-Burleson)
+- [Joshua Humprey](https://github.com/Humphreyj)
+- [Trey McGarity](https://github.com/TreyMcGarity)
+- [Jesse Tingle](https://github.com/Jesse-Tingle)
 
--   Submit a detailed bug report including your environment & browser, steps to reproduce the issue, actual and expected outcomes, where you believe the issue is originating from, and any potential solutions you have considered.
+### Previous Contributors
 
-### Feature Requests
+- [Isaiah Francois](https://github.com/FrancoisCoding)
+- [Nick Ballenger](https://github.com/Nick-Ballenger)
+- [Pat Palmerston](https://github.com/patpalmerston)
+- [Josh Gorton](https://github.com/jjgorton)
+- [Darren Richardson](https://github.com/AntonioUniverse)
+- [Mason Karsevar](https://github.com/Karsevar)
+- [Jenny Li](https://github.com/jli226)
 
-We would love to hear from you about new features which would improve this app and further the aims of our project. Please provide as much detail and information as possible to show us why you think your new feature should be implemented.
+### Additional Resources
 
-### Pull Requests
+- [Original Frontend Repository](https://github.com/BloomTech-Labs/coach-me-fe)
+- [Full Contributor History](https://github.com/BloomTech-Labs/coach-me-fe/graphs/contributors)
+- [Backend Repository](https://github.com/Jesse-Tingle/coach-me-be)
+- [Code of Conduct](./CODE_OF_CONDUCT.md)
 
-If you have developed a patch, bug fix, or new feature that would improve this app, please submit a pull request. It is best to communicate your ideas with the developers first before investing a great deal of time into a pull request to ensure that it will mesh smoothly with the project.
+## License
 
-Remember that this project is licensed under the MIT license, and by submitting a pull request, you agree that your work will be, too.
-
-#### Pull Request Guidelines
-
--   Ensure any install or build dependencies are removed before the end of the layer when doing a build.
-
--   Update the README.md with details of changes to the interface, including new plist variables, exposed ports, useful file locations and container parameters.
-
--   Ensure that your code conforms to our existing code conventions and test coverage.
-
--   Include the relevant issue number, if applicable.
-
--   You may merge the Pull Request in once you have the sign-off of two other developers, or if you do not have permission to do that, you may request the second reviewer to merge it for you.
-
-### Attribution
-
-These contribution guidelines have been adapted from [this good-Contributing.md-template](https://gist.github.com/PurpleBooth/b24679402957c63ec426).
-
-## Documentation
-
-See [Backend Documentation](<[https://github.com/coachmehealth/coach-me-be/blob/master/README.md](https://github.com/coachmehealth/coach-me-be/blob/master/README.md)>) for details on the backend of our project.
+This project is distributed under the [MIT License](./LICENSE).
